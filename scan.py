@@ -3,7 +3,7 @@ import os
 
 sys.path.append(os.path.join(os.path.dirname(__file__), 'libs'))
 import requests
-import PySimpleGUI as sg
+
 def check_hash(api_key, file_hash):
     url = f"https://www.virustotal.com/api/v3/files/{file_hash}"
     headers = {
